@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    <script
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/j
+s/bootstrap.bundle.min.js"></script>
+<script src="/static/scripts.js"></script>
+    <title >Reservas de sala</title>
+</head>
+<body>
+    <h1 id="title">Ingrese los datos de la reserva</h1>
+    <form  action="/reservar" method= "POST" id="reservaForm">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="Cantidad">Cantidad de personas:</label>
+        <input type="number" id="Cantidad" name="cantidad" min="1" required><br><br>
+
+        <label for="fecha">Fecha de reserva:</label>
+        <input type="date" id="fecha" name="fecha" required><br><br>
+
+        <label for="hora">Hora de reserva:</label>
+        <input type="time" id="hora" name="hora" required>
+        <h7> No se permite reservar despues de las 19:00</h7><br>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
